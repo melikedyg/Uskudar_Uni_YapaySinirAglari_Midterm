@@ -1,0 +1,9 @@
+# Python 3.13.18 (Google Colab, CPU) ortamında kullanılan sürümler (results/environment.json)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+# Colab'daki kurulum: torch 2.14.1+cpu (CPU sürümü)
+torch==2.14.1
+# joblib, scikit-learn ile birlikte kurulur
