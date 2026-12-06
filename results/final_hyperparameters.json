@@ -1,0 +1,268 @@
+{
+  "olusturma_zamani_utc": "2026-12-06T16:14:15+00:00",
+  "kod_surumu_repo_commit": "9981272338835368e5266caa9d0285a3d796f4a3",
+  "cpu_modeli": "AMD EPYC 7B12",
+  "nihai_secim": {
+    "kural": {
+      "birincil_metrik": "average_precision (inner validation, 3 kat)",
+      "ozet": "mean ve örnek SD (ddof=1), yuvarlanmamış değerler",
+      "gecersiz_aday": "3 geçerli inner fold sonucu yoksa seçim dışı; eksik katlarla ortalama alınmaz",
+      "esitlik_sirasi": [
+        "yüksek mean AP",
+        "düşük SD",
+        "az öğrenilebilir parametre",
+        "aynı yöntemde küçük aday numarası",
+        "yöntemler arasında manuel"
+      ],
+      "karar_esigi": 0.5
+    },
+    "manuel_en_iyi": {
+      "aday": "M1",
+      "dev_inner_cv_mean_ap": 0.43415894848034525,
+      "dev_inner_cv_sd_ap": 0.039188367936856025
+    },
+    "otomatik_en_iyi": {
+      "aday": "R4",
+      "dev_inner_cv_mean_ap": 0.44071999739134315,
+      "dev_inner_cv_sd_ap": 0.042213678994811786
+    },
+    "nihai_yontem": "random",
+    "nihai_aday": "R4"
+  },
+  "ana_model": "mlp_R4_seed14035",
+  "birincil_seed": 14035,
+  "konfigurasyon": {
+    "optimizer": "adam",
+    "hidden_layers": [
+      64
+    ],
+    "activation": "relu",
+    "dropout": 0.0,
+    "lr": 0.001958441683058078,
+    "weight_decay": 0.001,
+    "batch_size": 32,
+    "scaler": "standard",
+    "clipping": false,
+    "scheduler": true
+  },
+  "mimari": {
+    "girdi_sayisi": 61,
+    "gizli_katmanlar": [
+      64
+    ],
+    "aktivasyon": "relu",
+    "dropout": 0.0,
+    "cikis": "tek logit + sigmoid",
+    "ogrenilebilir_parametre": 4033
+  },
+  "on_isleme": {
+    "imputer": "median (sayısal)",
+    "kategorik": "unknown ayrı kategori, OneHotEncoder(handle_unknown='ignore')",
+    "scaler": "standard",
+    "clipping": false,
+    "clipping_yuzdelikleri": null,
+    "pdays": "clipping dışında, 999 korunur",
+    "ogrenilmis_istatistikler": {
+      "num": {
+        "median_imputer": {
+          "age": 38.0,
+          "campaign": 2.0,
+          "previous": 0.0,
+          "emp.var.rate": 1.1,
+          "cons.price.idx": 93.749,
+          "cons.conf.idx": -41.8,
+          "euribor3m": 4.857,
+          "nr.employed": 5191.0
+        },
+        "scaler": {
+          "mean": {
+            "age": 40.01678571428572,
+            "campaign": 2.532142857142857,
+            "previous": 0.18857142857142858,
+            "emp.var.rate": 0.10228571428571427,
+            "cons.price.idx": 93.58014464285715,
+            "cons.conf.idx": -40.52896428571429,
+            "euribor3m": 3.638604642857143,
+            "nr.employed": 5167.386285714286
+          },
+          "scale": {
+            "age": 10.24085325461961,
+            "campaign": 2.5233981582988685,
+            "previous": 0.5360018275935946,
+            "emp.var.rate": 1.5510118093209546,
+            "cons.price.idx": 0.5794512158745074,
+            "cons.conf.idx": 4.587006532292703,
+            "euribor3m": 1.7248682485233933,
+            "nr.employed": 72.90431212352316
+          }
+        }
+      },
+      "pdays": {
+        "median_imputer": {
+          "pdays": 999.0
+        },
+        "scaler": {
+          "mean": {
+            "pdays": 961.7603571428572
+          },
+          "scale": {
+            "pdays": 188.66613198190953
+          }
+        }
+      },
+      "onehot_kategoriler": {
+        "job": [
+          "admin.",
+          "blue-collar",
+          "entrepreneur",
+          "housemaid",
+          "management",
+          "retired",
+          "self-employed",
+          "services",
+          "student",
+          "technician",
+          "unemployed",
+          "unknown"
+        ],
+        "marital": [
+          "divorced",
+          "married",
+          "single",
+          "unknown"
+        ],
+        "education": [
+          "basic.4y",
+          "basic.6y",
+          "basic.9y",
+          "high.school",
+          "illiterate",
+          "professional.course",
+          "university.degree",
+          "unknown"
+        ],
+        "default": [
+          "no",
+          "unknown"
+        ],
+        "housing": [
+          "no",
+          "unknown",
+          "yes"
+        ],
+        "loan": [
+          "no",
+          "unknown",
+          "yes"
+        ],
+        "contact": [
+          "cellular",
+          "telephone"
+        ],
+        "month": [
+          "apr",
+          "aug",
+          "dec",
+          "jul",
+          "jun",
+          "mar",
+          "may",
+          "nov",
+          "oct",
+          "sep"
+        ],
+        "day_of_week": [
+          "fri",
+          "mon",
+          "thu",
+          "tue",
+          "wed"
+        ],
+        "poutcome": [
+          "failure",
+          "nonexistent",
+          "success"
+        ]
+      }
+    }
+  },
+  "egitim_ayarlari": {
+    "max_epochs": 150,
+    "early_stopping_patience": 15,
+    "early_stop_fraction": 0.15,
+    "scheduler": "ReduceLROnPlateau",
+    "scheduler_mode": "min",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 5,
+    "min_lr": 1e-05,
+    "monitor": "internal validation BCE loss (early-stop alt kümesi)",
+    "selection_metric": "average_precision (inner CV)",
+    "threshold": 0.5,
+    "sgd_momentum": 0.9
+  },
+  "karar_esigi": 0.5,
+  "veri": {
+    "development_kayit": 3295,
+    "fit_kayit": 2800,
+    "early_stop_kayit": 495,
+    "test_kayit": 824
+  },
+  "seedler": {
+    "agirlik_baslangic": [
+      14035,
+      14135,
+      14235
+    ],
+    "early_stop": 14034,
+    "batch": 14036,
+    "dropout": 14037,
+    "inner_cv": 14033
+  },
+  "seed_egitimleri": {
+    "14035": {
+      "ana_model": true,
+      "durum": "early_stopped",
+      "en_iyi_epoch": 5,
+      "durma_epochu": 20,
+      "en_iyi_early_stop_kaybi": 0.2783486247062683,
+      "son_lr": 0.0004896104207645,
+      "egitim_suresi_sn": 1.604367936000017,
+      "model_dosyasi": "results/final_model_seed14035.pt",
+      "on_isleme_dosyasi": "results/final_preprocessor_seed14035.joblib"
+    },
+    "14135": {
+      "ana_model": false,
+      "durum": "early_stopped",
+      "en_iyi_epoch": 18,
+      "durma_epochu": 33,
+      "en_iyi_early_stop_kaybi": 0.2777045667171478,
+      "son_lr": 0.0002448052103822,
+      "egitim_suresi_sn": 2.456630662000009,
+      "model_dosyasi": "results/final_model_seed14135.pt",
+      "on_isleme_dosyasi": "results/final_preprocessor_seed14135.joblib"
+    },
+    "14235": {
+      "ana_model": false,
+      "durum": "early_stopped",
+      "en_iyi_epoch": 18,
+      "durma_epochu": 33,
+      "en_iyi_early_stop_kaybi": 0.2777824997901916,
+      "son_lr": 0.0002448052103822,
+      "egitim_suresi_sn": 2.23732203000003,
+      "model_dosyasi": "results/final_model_seed14235.pt",
+      "on_isleme_dosyasi": "results/final_preprocessor_seed14235.joblib"
+    }
+  },
+  "referans_modeller": {
+    "dummy": {
+      "egitim_suresi_sn": 0.0024595930000259614,
+      "uyarilar": "",
+      "model_dosyasi": "results/final_dummy.joblib"
+    },
+    "logreg": {
+      "egitim_suresi_sn": 0.07405284499998288,
+      "uyarilar": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.",
+      "model_dosyasi": "results/final_logreg.joblib"
+    }
+  }
+}
