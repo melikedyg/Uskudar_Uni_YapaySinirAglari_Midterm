@@ -1,0 +1,14 @@
+{
+  "max_epochs": 150,
+  "early_stopping_patience": 15,
+  "early_stop_fraction": 0.15,
+  "scheduler": "ReduceLROnPlateau",
+  "scheduler_mode": "min",
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 5,
+  "min_lr": 1e-05,
+  "monitor": "internal validation BCE loss (early-stop alt kümesi)",
+  "selection_metric": "average_precision (inner CV)",
+  "threshold": 0.5,
+  "sgd_momentum": 0.9
+}

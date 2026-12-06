@@ -1,0 +1,111 @@
+{
+  "ortak_varsayilanlar": {
+    "optimizer": "adamw",
+    "hidden_layers": [
+      32
+    ],
+    "activation": "relu",
+    "dropout": 0.0,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "scaler": "standard",
+    "clipping": false,
+    "scheduler": true
+  },
+  "adaylar": {
+    "M1": {
+      "optimizer": "adamw",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "relu",
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "scaler": "standard",
+      "clipping": false,
+      "scheduler": true
+    },
+    "M2": {
+      "optimizer": "adam",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "relu",
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "scaler": "standard",
+      "clipping": false,
+      "scheduler": true
+    },
+    "M3": {
+      "optimizer": "sgd",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "relu",
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "scaler": "standard",
+      "clipping": false,
+      "scheduler": true
+    },
+    "M4": {
+      "optimizer": "adamw",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "relu",
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "scaler": "minmax",
+      "clipping": false,
+      "scheduler": true
+    },
+    "M5": {
+      "optimizer": "adamw",
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "activation": "relu",
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "scaler": "standard",
+      "clipping": false,
+      "scheduler": true
+    },
+    "M6": {
+      "optimizer": "adamw",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "relu",
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "scaler": "standard",
+      "clipping": false,
+      "scheduler": false
+    }
+  },
+  "amac": {
+    "M1": "Temel konfigürasyon",
+    "M2": "Optimizer etkisi",
+    "M3": "Optimizer etkisi",
+    "M4": "Ölçekleme etkisi",
+    "M5": "Mimari etkisi",
+    "M6": "Learning-rate-drop etkisi"
+  }
+}

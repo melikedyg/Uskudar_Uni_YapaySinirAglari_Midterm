@@ -1,0 +1,13 @@
+{
+  "birincil_metrik": "average_precision (inner validation, 3 kat)",
+  "ozet": "mean ve örnek SD (ddof=1), yuvarlanmamış değerler",
+  "gecersiz_aday": "3 geçerli inner fold sonucu yoksa seçim dışı; eksik katlarla ortalama alınmaz",
+  "esitlik_sirasi": [
+    "yüksek mean AP",
+    "düşük SD",
+    "az öğrenilebilir parametre",
+    "aynı yöntemde küçük aday numarası",
+    "yöntemler arasında manuel"
+  ],
+  "karar_esigi": 0.5
+}

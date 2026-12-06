@@ -1,0 +1,90 @@
+{
+  "ornekleme_seed": 14038,
+  "ornekleme_kurali": "Optimizer başına 2 aday; her scaler 2 kez ve clipping 3/3 seed'li permütasyonla; diğer parametreler ParameterSampler; LR optimizer aralığında log-uniform",
+  "adaylar": {
+    "R1": {
+      "optimizer": "sgd",
+      "hidden_layers": [
+        16
+      ],
+      "activation": "relu",
+      "dropout": 0.2,
+      "lr": 0.004260820374634008,
+      "weight_decay": 1e-05,
+      "batch_size": 64,
+      "scaler": "standard",
+      "clipping": true,
+      "scheduler": true
+    },
+    "R2": {
+      "optimizer": "sgd",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "tanh",
+      "dropout": 0.2,
+      "lr": 0.04877193769512698,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "scaler": "robust",
+      "clipping": true,
+      "scheduler": true
+    },
+    "R3": {
+      "optimizer": "adam",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "tanh",
+      "dropout": 0.0,
+      "lr": 0.00024228596546163687,
+      "weight_decay": 1e-05,
+      "batch_size": 64,
+      "scaler": "robust",
+      "clipping": true,
+      "scheduler": true
+    },
+    "R4": {
+      "optimizer": "adam",
+      "hidden_layers": [
+        64
+      ],
+      "activation": "relu",
+      "dropout": 0.0,
+      "lr": 0.001958441683058078,
+      "weight_decay": 0.001,
+      "batch_size": 32,
+      "scaler": "standard",
+      "clipping": false,
+      "scheduler": true
+    },
+    "R5": {
+      "optimizer": "adamw",
+      "hidden_layers": [
+        32
+      ],
+      "activation": "relu",
+      "dropout": 0.2,
+      "lr": 0.0008360368386883853,
+      "weight_decay": 0.001,
+      "batch_size": 32,
+      "scaler": "minmax",
+      "clipping": false,
+      "scheduler": true
+    },
+    "R6": {
+      "optimizer": "adamw",
+      "hidden_layers": [
+        64
+      ],
+      "activation": "tanh",
+      "dropout": 0.2,
+      "lr": 0.002903857798763736,
+      "weight_decay": 0.0,
+      "batch_size": 128,
+      "scaler": "minmax",
+      "clipping": false,
+      "scheduler": true
+    }
+  }
+}
