@@ -1,0 +1,27 @@
+{
+  "STUDENT_NUMBER": "264312005",
+  "seeds": {
+    "BASE_SEED": 14031,
+    "SPLIT_SEED": 14031,
+    "OUTER_CV_SEED": 14032,
+    "INNER_CV_SEED": 14033,
+    "EARLY_STOP_SEED": 14034,
+    "TORCH_INIT_SEED_PRIMARY": 14035,
+    "TORCH_INIT_SEEDS_STABILITY": [
+      14035,
+      14135,
+      14235
+    ],
+    "TORCH_BATCH_SEED": 14036,
+    "TORCH_DROPOUT_SEED": 14037,
+    "RANDOM_SEARCH_SEED": 14038,
+    "BOOTSTRAP_SEED": 14039,
+    "PYTHON_SEED": 14040,
+    "NUMPY_SEED": 14041
+  },
+  "aciklama": {
+    "kural": "Her seed = BASE_SEED + sabit ofset; BASE_SEED = int(STUDENT_NUMBER[-5:]) + 2026",
+    "pytorch": "PyTorch seed'leri rol bazında kullanılır: model oluşturulmadan önce torch.manual_seed(TORCH_INIT_SEED), DataLoader için torch.Generator(TORCH_BATCH_SEED), model oluşturulduktan sonra dropout için torch.manual_seed(TORCH_DROPOUT_SEED).",
+    "seed_kararliligi": "Yalnızca ağırlık-başlangıç seed'i (TORCH_INIT_SEEDS_STABILITY) değişir; veri bölünmesi, early-stop alt kümesi, batch sıralaması ve dropout seed'leri sabittir."
+  }
+}

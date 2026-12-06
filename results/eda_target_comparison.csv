@@ -1,0 +1,27 @@
+tablo,ozellik,istatistik,no (0),yes (1),kategori,sayi,pozitif_orani
+sayisal,age,mean,39.753,42.38,,,
+sayisal,age,median,38.0,39.0,,,
+sayisal,campaign,mean,2.6,1.97,,,
+sayisal,campaign,median,2.0,2.0,,,
+sayisal,pdays,mean,983.439,784.332,,,
+sayisal,pdays,median,999.0,999.0,,,
+sayisal,previous,mean,0.142,0.546,,,
+sayisal,previous,median,0.0,0.0,,,
+sayisal,emp.var.rate,mean,0.25,-1.19,,,
+sayisal,emp.var.rate,median,1.1,-1.8,,,
+sayisal,cons.price.idx,mean,93.599,93.411,,,
+sayisal,cons.price.idx,median,93.918,93.369,,,
+sayisal,cons.conf.idx,mean,-40.602,-39.817,,,
+sayisal,cons.conf.idx,median,-41.8,-40.3,,,
+sayisal,euribor3m,mean,3.818,2.132,,,
+sayisal,euribor3m,median,4.857,1.264,,,
+sayisal,nr.employed,mean,5176.363,5092.916,,,
+sayisal,nr.employed,median,5195.8,5099.1,,,
+kategorik,poutcome,,,,failure,360.0,0.1333
+kategorik,poutcome,,,,nonexistent,2822.0,0.0847
+kategorik,poutcome,,,,success,113.0,0.6549
+kategorik,contact,,,,cellular,2119.0,0.1406
+kategorik,contact,,,,telephone,1176.0,0.0536
+kategorik,default,,,,no,2647.0,0.1201
+kategorik,default,,,,unknown,647.0,0.0665
+kategorik,default,,,,yes,1.0,0.0

@@ -1,0 +1,53 @@
+{
+  "veri_kaynagi": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+  "indirme_baglantisi": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+  "dosya": "bank-additional.csv",
+  "ayirici": ";",
+  "hedef": "y",
+  "hedef_donusumu": {
+    "no": 0,
+    "yes": 1
+  },
+  "cikarilan_sutunlar": [
+    "duration"
+  ],
+  "sayisal_sutunlar": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "kategorik_sutunlar": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "clipping_sutunlari": [
+    "age",
+    "campaign",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "ozel_kodlar": {
+    "pdays": 999
+  },
+  "unknown_politikasi": "ayrı kategori olarak tutulur",
+  "kopya_kayit_politikasi": "hiçbir kayıt silinmez",
+  "original_index": "CSV dosyasındaki 0 tabanlı satır sırası (başlık hariç)"
+}

@@ -1,0 +1,10 @@
+ozellik,clipping_uygulanir,q1,q3,iqr,iqr_sifir,alt_sinir_1.5iqr,ust_sinir_1.5iqr,iqr_aykiri_sayisi,p01,p99,yuzdelik_disi_sayisi
+age,True,32.0,47.0,15.0,False,9.5,69.5,29,24.0,68.0,59
+campaign,True,1.0,3.0,2.0,False,-2.0,6.0,189,1.0,13.06,33
+pdays,False,999.0,999.0,0.0,True,999.0,999.0,124,3.0,999.0,5
+previous,True,0.0,0.0,0.0,True,0.0,0.0,473,0.0,2.0,30
+emp.var.rate,True,-1.8,1.4,3.2,False,-6.6,6.2,0,-3.4,1.4,0
+cons.price.idx,True,93.075,93.994,0.919,False,91.697,95.372,0,92.201,94.473,33
+cons.conf.idx,True,-42.7,-36.4,6.3,False,-52.15,-26.95,36,-50.0,-26.9,20
+euribor3m,True,1.334,4.961,3.627,False,-4.107,10.402,0,0.691,4.968,52
+nr.employed,True,5099.1,5228.1,129.0,False,4905.6,5421.6,0,4963.6,5228.1,0
