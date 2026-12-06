@@ -18,5 +18,26 @@
         "torch": "2.14.1+cpu"
       }
     }
+  ],
+  "02_nested_cv": [
+    {
+      "zaman_utc": "2026-12-06T15:38:56+00:00",
+      "colab": true,
+      "python": "3.13.18",
+      "isletim_sistemi": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "cpu_modeli": "AMD EPYC 7B12",
+      "cpu_cekirdek_sayisi": 2,
+      "ram_gb": 12.67,
+      "gpu_mevcut": false,
+      "torch_threads": 1,
+      "kutuphaneler": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0",
+        "torch": "2.14.1+cpu"
+      }
+    }
   ]
 }
